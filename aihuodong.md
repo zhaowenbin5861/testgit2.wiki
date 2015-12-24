@@ -1,5 +1,5 @@
 <graphviz>
-digraph g {
+digraph G{
 	subgraph cluster0 {
 		//我是一个子图，subgraph定义了我，
 		node[style = filled, color = white];
